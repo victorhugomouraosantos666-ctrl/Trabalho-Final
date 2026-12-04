@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>16/28</title>
+</head>
+
+<body id="topo">
+
+    <!-- Atividade 1 -->
+    <h1>Minha Primeira Homepage</h1>
+    <h2>Primeiro Parágrafo</h2>
+
+    <!-- Atividade 2 -->
+    <h2>Sobre mim</h2>
+    <p>Meu nome é Luis Fernando e eu estudo no IFCE de Fortaleza. Eu gosto de treinar, tomar café e maratonar séries.</p>
+    <p>Meu nome é Victor Hugo Mourão Santos. Eu estudo no IFCE de Fortaleza, gosto do número 67, gosto da cor rosa, sou de informática e por isso gosto de Roblox.</p>
+
+    <hr>
+
+    <!-- Atividade 3 -->
+    <p>
+        <a href="https://www.youtube.com/watch?v=EfyUnRuZKE&pp=yGUZZHiGa091c2UgY91ymluagEGZUGyYXNTY%3D" target="_blank">
+            Link para o vídeo
+        </a>
+    </p>
+
+    <p>
+        <a href="https://www.thecampusqd.com/uploads/files/pdf sample 2.pdf" target="_blank">
+            Abrir PDF
+        </a>
+    </p>
+
+    <p><a href="#topo">Voltar ao topo</a></p>
+
+    <!-- Atividade 4 -->
+    <figure>
+        <img src="https://i.pinimg.com/736x/99/bc/6c/99bc6c7ac470f87f9a4228e13522c003.jpg"
+             alt="Imagem de exemplo"
+             width="300">
+        <figcaption>Figura 1 - Imagem de exemplo (Fonte: Pinterest)</figcaption>
+    </figure>
+
+    <!-- Atividade 5 -->
+    <h2>Tabela de Contatos</h2>
+
+    <table border="1">
+        <tr>
+            <th>Nome:</th>
+            <th>Email:</th>
+            <th>Telefone:</th>
+        </tr>
+        <tr>
+            <td>Luis Fernando</td>
+            <td>luis@email.com</td>
+            <td>99999-9999</td>
+        </tr>
+        <tr>
+            <td>Victor Hugo</td>
+            <td>victor@email.com</td>
+            <td>99999-9999</td>
+        </tr>
+    </table>
+
+    <!-- Atividade 6 -->
+    <div id="container">
+        <h2>Sobre Mim:</h2>
+
+        <h2>Projetos:</h2>
+        <ul>
+            <li>Projeto 1</li>
+            <li>Projeto 2</li>
+            <li>Projeto 3</li>
+        </ul>
+
+        <footer>
+            <p>P3-INFO. Todos os direitos reservados a Luis Fernando Teles da Silva e Victor Hugo Mourão Santos.</p>
+        </footer>
+    </div>
+
+    <!-- Atividade 7 -->
+    <h2>Formulário</h2>
+    <form>
+        Usuário: <input type="text" name="campo_texto"><br>
+        Senha: <input type="password" name="campo_senha"><br>
+        <input type="submit" value="Enviar">
+    </form>
+
+    <!-- Atividade 8 -->
+    <button id="myButton">Clique Aqui!</button>
+    <p id="message"></p>
+
+    <!-- Atividade 9 -->
+    <h2>Mensagem</h2>
+    <label for="mensagem">Mensagem:</label>
+    <input type="text" id="mensagem">
+    <p id="quantidade">Quantidade de caracteres: 0</p>
+
+    <!-- Atividade 10 -->
+    <h2>Enviar para o servidor de teste</h2>
+    <form action="https://httpbin.org/post" method="POST">
+        Usuário: <input type="text" name="usuario"><br>
+        Senha: <input type="password" name="senha"><br>
+        <button type="submit">Entrar</button>
+    </form>
+
+    <!-- Atividade 11 -->
+    <h2>Simular login</h2>
+    <form onsubmit="validarLogin(event)">
+        Usuário: <input type="text" id="user"><br>
+        Senha: <input type="password" id="pass"><br>
+        <button type="submit">Entrar</button>
+    </form>
+
+    <script>
+        // Atividade 8
+        const button = document.getElementById('myButton');
+        const message = document.getElementById('message');
+
+        button.addEventListener('click', () => {
+            message.textContent = 'Você clicou no botão com sucesso. Parabéns, você é mais inteligente do que imaginava!';
+        });
+
+        console.log('Script feito com sucesso!');
+
+        // Atividade 9
+        const mensagem = document.getElementById('mensagem');
+        const quantidade = document.getElementById('quantidade');
+
+        mensagem.addEventListener('keyup', () => {
+            quantidade.textContent = 'Quantidade de caracteres: ' + mensagem.value.length;
+        });
+
+        // Atividade 11
+        function validarLogin(event) {
+            event.preventDefault();
+
+            const user = document.getElementById('user').value;
+            const pass = document.getElementById('pass').value;
+
+            if (user === 'admin' && pass === '1234') {
+                window.location.href = 'sucesso.html';
+            } else {
+                window.location.href = 'erro.html';
+            }
+        }
+    </script>
+
+</body>
+</html>
