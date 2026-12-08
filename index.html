@@ -62,11 +62,13 @@
     <h2>Tabela de Contatos</h2>
 
     <table border="1">
+      </thead>   
         <tr>
             <th>Nome:</th>
             <th>Email:</th>
             <th>Telefone:</th>
         </tr>
+      </thead>
         <tr>
             <td>Luis Fernando</td>
             <td>luis@email.com</td>
@@ -103,12 +105,19 @@
 </div>
 
     <!-- Atividade 7 -->
-    <h2>Formulário</h2>
-    <form>
-        Usuário: <input type="text" name="campo_texto"><br>
-        Senha: <input type="password" name="campo_senha"><br>
-        <input type="submit" value="Enviar">
-    </form>
+   <h2>Formulário</h2>
+
+<form>
+    <label for="usuario">Usuário:</label>
+    <input type="text" id="usuario" name="campo_texto">
+    <br>
+
+    <label for="senha">Senha:</label>
+    <input type="password" id="senha" name="campo_senha">
+    <br>
+
+    <button type="submit">Enviar</button>
+</form>
 
     <!-- Atividade 8 -->
     <button id="myButton">Clique Aqui!</button>
