@@ -17,5 +17,5 @@
 6. Use outros dados para acessar a página de erro.
 
 ## Partes mais fáceis e difíceis
-As partes mais fáceis foram criar os elementos HTML.
-A parte mais difícil foi conectar os arquivos index.html, sucesso.html e erro.html, fazendo com que o formulário redirecionasse para a página correta de acordo com os dados informados.
+- As partes mais fáceis foram criar os elementos HTML.
+- A parte mais difícil foi conectar os arquivos index.html, sucesso.html e erro.html, fazendo com que o formulário redirecionasse para a página correta de acordo com os dados informados.
